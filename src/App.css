@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+header {
+  padding-block-start: 40px;
+  margin-block-end: 45px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.75rem;
+  font-weight: bold;
+}
+
+main {
+  min-height: calc(100vh - (420px));
+  margin-block-end: 100px;
+}
+.container {
+  width: min(80%, 450px);
+  margin: 0 auto;
+}
+
+form,
+label,
+input,
+button {
+  width: 100%;
+}
+
+.details,
+input,
+button {
+  border-radius: 10px;
+}
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 40px;
+  font-size: 1.125rem;
+}
+
+input {
+  display: block;
+  padding: 20px 15px;
+  margin-block-start: 10px;
+  border: 1px solid #d3d3d3;
+  background-color: #fcf9f9;
+  outline-color: #d3d3d3;
+}
+
+button {
+  background-color: #574dcc;
+  color: white;
+  padding-block: 20px;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+.error {
+  color: red;
+}
+
+.details {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 80%;
+  margin: 0 auto;
+  gap: 20px;
+  padding: 30px;
+  font-size: 1.125rem;
+  background-color: #f2f2f2;
+}
+
+.details + button {
+  display: block;
+  margin-inline: auto;
+  width: 65%;
+  margin-block-start: 20px;
+}
+footer {
+  padding-bottom: 170px;
+  font-size: 1.25rem;
+  text-align: center;
+
+  span,
+  a {
+    font-weight: bold;
+  }
+}
